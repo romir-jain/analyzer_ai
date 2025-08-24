@@ -269,21 +269,6 @@ After you are done, start seeing real analytics on your dashboard.
 
 ---
 
-### 🌟 Quick Links
-
-- **Try it out:** [getanalyzr.vercel.app](https://getanalyzr.vercel.app)
-- **Get the code:** [GitHub](https://github.com/arjuncodess/analyzr)
-- **Launch:** [Product Hunt](https://www.producthunt.com/posts/getanalyzr)
-
----
-
-### 💬 Let's Chat!
-
-Got questions? Ideas? Just want to say hi.
-
-- Drop an issue on GitHub
-- DM me on Discord or X (@ArjunCodess)
-
 We love hearing from users! 
 
 ---
